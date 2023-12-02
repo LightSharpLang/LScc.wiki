@@ -84,3 +84,16 @@ $condition_name
  i = 3
 $
 ```
+
+## Headings
+
+LS have two types of headers: precompiled and normal headers
+they can by included with two different keywords:
+
+```
+with "file.pclslib"
+"for precompiled headers"
+
+include "file.ls"
+"for classic headers in light sharp"
+```
