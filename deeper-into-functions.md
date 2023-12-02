@@ -38,7 +38,7 @@ goto() Takes 1 argument
 
 return() returns a value and exits the function
 nop() does nothing
-int() call a sostware interrupt
+int() call a software interrupt
 syscall() call a syscall
 label() creates a label
 goto() jumps to a label
