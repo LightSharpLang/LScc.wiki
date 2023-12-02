@@ -17,7 +17,7 @@ in LS we want to simplify coding by removing tokens when we can and make a littl
 
 What is a programming language without variables? So in LS we indeed have variables.
 
-Variables are typeless, but the operators needs a type to be identified, so they are easily convertible from any type to an other:
+Variables are semi typeless, but the operators needs a type to be identified, so they are easily convertible from any type to an other:
 ```
 "The following code explains how variable works"
 
