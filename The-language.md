@@ -1,0 +1,86 @@
+## Introduction
+
+The language is compiled directly in assembly, making it a lowlevel languages.
+It is defined by the fact that all types of variables are convertibles and has an 8 bytes size.
+The language is customisable with the operator overloading system.
+
+# Basic learning
+
+L# (Simplified into LS) is made in three basic occurences:
+- variables
+- conditions
+- functions
+
+in LS we want to simplify coding by removing tokens when we can and make a little harmony of functions.
+
+## Variables
+
+What is a programming language without variables? So in LS we indeed have variables.
+
+Variables are typeless, but the operators needs a type to be identified, so they are easily convertible from any type to an other:
+```
+"The following code explains how variable works"
+
+"defining a variable of type int without specifying the type"
+name = 0
+
+"defining a variable of type any by specifying the type"
+any name = 0
+
+"converting a variable from type ptr to int"
+ptr pointer_a = 0
+int pointer_a = pointer_a
+```
+
+speaking of types, here is all the types LS have:
+
+```
+any         size: 8 bytes
+int         size: 8 bytes
+float       size: 8 bytes
+str         size: 8 bytes (is a pointer to the string)
+ptr         size: 8 bytes
+```
+
+you cannot define other types than those yet, and arrays aren't supported yet.
+
+## Functions
+
+The function definition uses the keyword 'def' and 'end' like so:
+```
+def start():
+  code
+end
+```
+
+and to call them you need to specify the name and the parameters
+
+```
+foo(param1, param2, ...)
+```
+
+## Conditions:
+
+Conditions are the center pillar of any programming language, it is what makes it dynamic and not fixed.
+A condition in LS is defined and do not takes any place in memory, is it dynamic and reusable.
+```
+"The following code explains the condition definition system"
+
+$condition_name = a == b
+
+"Warning a condition IS NOT a variable!"
+int a = condition_name
+"throws an error because a condition is NOT in memory nor a function!"
+```
+
+using a condition has two different syntaxes: inline and multiline
+
+```
+int i = 1
+$condition_name = 1 == i
+$condition_name$ i = 2
+
+$condition_name
+ i = 3
+$
+```
