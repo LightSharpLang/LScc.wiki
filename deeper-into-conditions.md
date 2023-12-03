@@ -26,8 +26,8 @@ To compense the lack of the 'else' structure, i provided a lot of operators
 map < string, Tokentypes > tokens_dict = {
     { "==", Tokentypes::je },
     { "!=" , Tokentypes::jne },
-    { "=_", Tokentypes::jz },
-    { "!_", Tokentypes::jnz },
+    { "=True", Tokentypes::jz },
+    { "=False", Tokentypes::jnz },
     { ">", Tokentypes::jg },
     { "!>", Tokentypes::jng},
     { ">=", Tokentypes::jge },
