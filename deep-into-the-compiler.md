@@ -83,3 +83,50 @@ and 32 of 64 bits depends of the architecture of the host.
 
 The start() function is the default function.
 For windows a WinMain() function will be placed if the start() function is present.
+
+# structure of the language
+
+The structure of the language is very flexible:
+- comas
+- identation
+-semi colon
+- types...
+
+How does that works?
+
+## comas
+
+comas are treated as 'separator' by the tokenizer, it is only for human interpretation, for better reading.
+for a function foo() with three parameters A B and C:
+
+```
+def foo(A B C):
+end
+```
+
+the compiler finds the 'def' token, then store the name of the function 'foo' then find the first parenthesis and collects constants (_[a-z][A-Z]) types and comas are ignored.
+
+## ident
+
+identation isn't necessary at all, as you saw, the syntax is made so we don't need identation de separate code blocks:
+
+```
+def foo():
+code
+end
+
+$condition
+code
+$
+```
+
+## types
+
+types are not necessary, by default a variable is of type 'any', and the type is deducted from the given value:
+```
+var = 0 "deducted int"
+var = var2 "deducted type of var2"
+var = "hello" "deducted str"
+var = 0.5 "deducted float"
+var = foo() "deducted any"
+```
