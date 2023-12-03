@@ -51,3 +51,15 @@ j = i + 1
 mathematical expression of i + 1
 doesn't modify the value of i
 ```
+
+# strings
+
+As you saw Light Sharp uses strings as comments, so how to define strings?
+
+```
+str variable = "hello world"
+or
+variable = "hello world"
+```
+
+and that's it
