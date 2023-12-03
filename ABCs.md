@@ -44,6 +44,45 @@ ptr         size: 8 bytes
 
 you cannot define other types than those yet, and arrays aren't supported yet.
 
+### fixed types
+
+You can fix a type of a variable, use fix()
+```
+int i = 0
+fix(i)
+
+i = 0.5 <= Error
+```
+
+fix() can have multiple parameters
+
+```
+int i = 0
+int j = 0
+int k = 0
+int l = 0
+
+fix(i, j, k, l)
+```
+
+### signed / unsigned
+
+You can sign and unsign a variable by using sign() and unsign() functions
+
+```
+int i = 0
+sign(i)
+unsign(i)
+```
+and seek those attributes by using the is() function
+
+```
+int i = 0
+sign(i)
+is(UNSIGNED, i) <= return false
+in(SIGNED, i) <= return true
+```
+
 ## Functions
 
 The function definition uses the keyword 'def' and 'end' like so:
