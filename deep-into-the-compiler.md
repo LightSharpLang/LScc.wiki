@@ -7,11 +7,11 @@ The compiler have an three different phases:
 
 The tokenization phase separate the characters in the file into a list.
 Tokens follows this rule:
-- if it is _[a-z][A-Z][0-9] it is a single word
-- if it is another character it is a single word
-- if is has two " or two ' is is a single word
+- if it is _[a-z][A-Z][0-9] it is a single word, a "constant"
+- if it is another character it is a single word, symbols
+- if is has two " or two ' is is a single word, strings
 - a space always separate two words
-- even an end of line is in a string.
+- even an end of line is in a string, multiline strings.
 
 The interpretation phase assign to each tokens a value
 
