@@ -136,3 +136,23 @@ with "file.pclslib"
 include "file.ls"
 "for classic headers in light sharp"
 ```
+
+## String Escapes
+
+the supported string espaces characters are:
+
+```python
+"""
+\n
+\\
+\t
+\v
+\'
+\b
+\"
+\r
+\0
+\f
+\a
+"""
+```
