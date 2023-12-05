@@ -141,7 +141,7 @@ include "file.ls"
 
 the supported string espaces characters are:
 
-```python
+```py
 """
 \n
 \\
