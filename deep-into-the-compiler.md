@@ -66,10 +66,10 @@ for 32 bits OSes, windows and linux.
 
 -cc
 
-choose the calling convention between M64, SysV and SysVi386
+choose the calling convention between M64, SysV, SysVi386 and cdecl
 you are free to choose them:
-windows uses M64 (Microsoft 64)
-Linux uses either SysV or SysVi386
+
+cdecl is the default value
 ```
 
 the use of LScc is
