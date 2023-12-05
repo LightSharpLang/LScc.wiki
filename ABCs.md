@@ -124,6 +124,21 @@ $condition_name
 $
 ```
 
+### Else
+
+The else statement is more like a 'not':
+
+```
+int i = 1
+$condition_name = 1 == i
+$!condition_name$ i = 1
+
+means:
+if (!(i == 1)) {
+  i = 1
+}
+```
+
 ## Headings
 
 LS have two types of headers: precompiled and normal headers
