@@ -140,16 +140,16 @@ include "file.ls"
 ## String Escapes
 
 the supported string espaces characters are:
-<p style="color:pink;">
-\n
-\\
-\t
-\v
-\'
-\b
-\"
-\r
-\0
-\f
-\a
+<p style="color:#eeee00;">
+\n</br>
+\\</br>
+\t</br>
+\v</br>
+\'</br>
+\b</br>
+\"</br>
+\r</br>
+\0</br>
+\f</br>
+\a</br>
 </p>
