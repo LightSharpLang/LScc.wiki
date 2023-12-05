@@ -141,18 +141,18 @@ include "file.ls"
 
 the supported string espaces characters are:
 
-```py
-"""
-\n
-\\
-\t
-\v
-\'
-\b
-\"
-\r
-\0
-\f
-\a
-"""
+```C
+"\
+\n    \
+\\    \
+\t    \
+\v    \
+\'    \
+\b    \
+\"    \
+\r    \
+\0    \
+\f    \
+\a    \
+"
 ```
