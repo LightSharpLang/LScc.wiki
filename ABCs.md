@@ -98,6 +98,30 @@ and to call them you need to specify the name and the parameters
 foo(param1, param2, ...)
 ```
 
+### child function
+
+A child function is a function that has a parent object:
+
+```
+int a = 0
+a.foo()
+```
+
+the parent object is passed automatically as the first argument.
+A chils can be declared as any types and can support any types as parameters.
+yet, only one child can have a name:
+
+```
+float child toFloat(int a):
+end
+
+float child toFloat(str a):
+end
+```
+only the first defined will be found by the compiler.
+
+And, lastly, a child can only be defined in the precompiled .pclslib files.
+
 ## Conditions:
 
 Conditions are the center pillar of any programming language, it is what makes it dynamic and not fixed.
