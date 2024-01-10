@@ -40,10 +40,10 @@ with "stdlang.pclslib"
 def start():
   int i = 1
   i + 1
-  "is equal to typing i = i + 1"
+  """is equal to typing i = i + 1"""
 
   int j = i + 1
-  "doesn't modify the value of i because it is a mathematical expression"
+  """doesn't modify the value of i because it is a mathematical expression"""
 end
 ```
 
@@ -124,9 +124,9 @@ $
 
 types are not necessary, by default a variable is of type 'any', and the type is deducted from the given value:
 ```
-var = 0 "deducted int"
-var = var2 "deducted type of var2"
-var = "hello" "deducted str"
-var = 0.5 "deducted float"
-var = foo() "deducted any"
+var = 0 """deducted int"""
+var = var2 """deducted type of var2"""
+var = "hello" """deducted str"""
+var = 0.5 """deducted float"""
+var = foo() """deducted any"""
 ```
