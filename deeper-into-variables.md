@@ -22,8 +22,8 @@ basic operators are defined into <a href="https://github.com/LightSharpLang/LSst
 
 ```
 <=(any a, ptr b)  retrieve a value from a pointer
-<-(any a, any b)  assign an addresss to a pointer
-->(any a, any b)  assigna value to an address
+<-(any a, any b)  assign an address to a pointer
+->(any a, any b)  assign a value to an address
 
 +(int a, int b)  add two integers
 -(int a, int b)  substract
