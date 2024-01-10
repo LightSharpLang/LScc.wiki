@@ -20,7 +20,7 @@ it means "if X is true and Y is true, then do:"
 
 # operators
 
-To compense the lack of the 'else' structure, i provided a lot of operators
+i provided a lot of operators:
 
 ```cpp
 map < string, Tokentypes > tokens_dict = {
@@ -70,3 +70,12 @@ $X$ i = 3
 ```
 
 the second condition will be dynamic and will look if i is still equals to 1, whatever the result of the last check
+
+## else
+
+the else structure is made by adding ! before the name of the condition:
+```
+$condition = 1 == 1
+$condition$ i = 1 """ if 1 == 1 then ... """
+$!condition$ i = 0 """ if not ... """
+```
