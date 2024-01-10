@@ -19,15 +19,15 @@ What is a programming language without variables? So in LS we indeed have variab
 
 Variables are semi typeless, but the operators needs a type to be identified, so they are easily convertible from any type to an other:
 ```
-"The following code explains how variable works"
+"""The following code explains how variable works"""
 
-"defining a variable of type int without specifying the type"
+"""defining a variable of type int without specifying the type"""
 name = 0
 
-"defining a variable of type any by specifying the type"
+"""defining a variable of type 'any' by specifying the type"""
 any name = 0
 
-"converting a variable from type ptr to int"
+"""converting a variable from type ptr to int"""
 ptr pointer_a = 0
 int pointer_a = pointer_a
 ```
@@ -38,7 +38,7 @@ speaking of types, here is all the types LS have:
 any         size: 8 bytes
 int         size: 8 bytes
 float       size: 8 bytes
-str         size: 8 bytes (is a pointer to the string)
+str         size: 8 bytes (is a pointer to the ascii string)
 ptr         size: 8 bytes
 ```
 
@@ -127,13 +127,13 @@ And, lastly, a child can only be defined in the precompiled .pclslib files.
 Conditions are the center pillar of any programming language, it is what makes it dynamic and not fixed.
 A condition in LS is defined and do not takes any place in memory, is it dynamic and reusable.
 ```
-"The following code explains the condition definition system"
+"""The following code explains the condition definition system"""
 
 $condition_name = a == b
 
-"Warning a condition IS NOT a variable!"
+"""Warning a condition IS NOT a variable!"""
 int a = condition_name
-"throws an error because a condition is NOT in memory nor a function!"
+"""throws an error because a condition is NOT in memory nor a function!"""
 ```
 
 using a condition has two different syntaxes: inline and multiline
@@ -170,10 +170,10 @@ they can by included with two different keywords:
 
 ```
 with "file.pclslib"
-"for precompiled headers"
+"""for precompiled headers"""
 
 include "file.ls"
-"for classic headers in light sharp"
+"""for classic headers in light sharp"""
 ```
 
 ## String Escapes
@@ -192,3 +192,5 @@ the supported string espaces characters are:
 \f
 \a
 ```
+
+strings are 1 bytes per character
