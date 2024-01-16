@@ -112,15 +112,33 @@ A chils can be declared as any types and can support any types as parameters.
 yet, only one child can have a name:
 
 ```
-float child toFloat(int a):
+def child toFloat(int a):
 end
 
+def child toFloat(str a):
+end
+```
+
+A L# child is semi interpreted: which means that the output is different be the arguments' type
+
+```
+def child toFloat(any a):
+  $isInt = a is int """ the operator 'is' is a interpreted operator,  which means that the condition will be compiled only if true """
+  $isStr = a is str
+  
+  $isInt$ rax = intToFloat(a) """ rax is the default return variable as return() in child end the caller function """
+  $isStr$ rax = strToFloat(a)
+end
+```
+
+only the first defined will be found by the compiler.
+
+To define a child in a precompiled .pclslib files you need to specify the output type:
+
+```
 float child toFloat(str a):
 end
 ```
-only the first defined will be found by the compiler.
-
-And, lastly, a child can only be defined in the precompiled .pclslib files.
 
 ## Conditions:
 
